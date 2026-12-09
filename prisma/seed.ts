@@ -29,21 +29,21 @@ async function main() {
     console.log('└────────────────────────────────────────────────────────┘');
     console.log('✅ Users seeded successfully\n');
 
-    // Seed Stores with Biometric
-    console.log('┌─ 🏬 SEEDING STORES WITH BIOMETRIC ────────────────────┐');
-    console.log('│');
-    await seedStoresWithBiometric(prisma);
-    console.log('│');
-    console.log('└────────────────────────────────────────────────────────┘');
-    console.log('✅ Stores with biometric seeded successfully\n');
+    // // Seed Stores with Biometric
+    // console.log('┌─ 🏬 SEEDING STORES WITH BIOMETRIC ────────────────────┐');
+    // console.log('│');
+    // await seedStoresWithBiometric(prisma);
+    // console.log('│');
+    // console.log('└────────────────────────────────────────────────────────┘');
+    // console.log('✅ Stores with biometric seeded successfully\n');
 
-    // Seed Backup Sync Count
-    console.log('┌─ 📊 SEEDING BACKUP SYNC COUNT ────────────────────────┐');
-    console.log('│');
-    await seedBackupSyncCount(prisma);
-    console.log('│');
-    console.log('└────────────────────────────────────────────────────────┘');
-    console.log('✅ Backup sync count seeded successfully\n');
+    // // Seed Backup Sync Count
+    // console.log('┌─ 📊 SEEDING BACKUP SYNC COUNT ────────────────────────┐');
+    // console.log('│');
+    // await seedBackupSyncCount(prisma);
+    // console.log('│');
+    // console.log('└────────────────────────────────────────────────────────┘');
+    // console.log('✅ Backup sync count seeded successfully\n');
 
     // Completion
     console.log(
